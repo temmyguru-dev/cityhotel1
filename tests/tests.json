@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Send a hotel booking enquiry from the availability form",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "booking enquiry form",
+      "date and guest selection",
+      "WhatsApp booking handoff"
+    ],
+    "description": "Verifies visitors can enter stay details and launch a prefilled WhatsApp enquiry.",
+    "steps": [
+      "Open the hotel homepage",
+      "Choose check-in and check-out dates and select guest count",
+      "Choose a room preference and submit the availability enquiry"
+    ],
+    "expected": "A new WhatsApp conversation opens with City Walk Hotel and includes the selected dates, guest count and room preference."
+  },
+  {
+    "name": "Navigate hotel information and contact the hotel",
+    "viewport": "desktop",
+    "covers": [
+      "hotel information navigation",
+      "amenities and lounge information",
+      "telephone and WhatsApp contact",
+      "map directions"
+    ],
+    "description": "Verifies the primary hotel sections and contact routes are accessible.",
+    "steps": [
+      "Use the navigation to open Stay, Experience, Dining and Gallery",
+      "Scroll to the location section",
+      "Open directions and use the hotel enquiry contact"
+    ],
+    "expected": "The relevant sections are visible, directions open Google Maps, and the enquiry action opens a WhatsApp message addressed to the hotel."
+  },
+  {
+    "name": "Use the responsive mobile booking enquiry",
+    "viewport": "mobile",
+    "covers": [
+      "mobile navigation",
+      "responsive booking form",
+      "booking date validation"
+    ],
+    "description": "Verifies the mobile menu and booking enquiry form remain usable on a narrow screen.",
+    "steps": [
+      "Open the site at a mobile viewport",
+      "Expand the navigation menu and select Stay",
+      "Enter a check-in date, then choose an earlier check-out date"
+    ],
+    "expected": "The menu closes after navigation, the booking form remains within the viewport, and the earlier check-out date is not selectable."
+  }
+]
