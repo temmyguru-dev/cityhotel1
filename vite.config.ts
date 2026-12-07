@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: './cityhotel1',
+  base: '/cityhotel1/',
   build: {
     outDir: process.env.APPDEPLOY_VITE_OUT_DIR || 'dist',
     sourcemap:
@@ -11,3 +11,4 @@ export default defineConfig({
     target: ['chrome87', 'edge88', 'firefox78', 'safari14'],
   },
 });
+
